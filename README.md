@@ -46,14 +46,14 @@ JobRadar is organized as a modern full-stack TypeScript system where each part h
   Users (Browser)
          │
          ▼
-  Web App (Vercel — Next.js 15)
+  Web App (Vercel )
   Browse jobs, check ResumeFit AI, manage alerts
          │
          ▼
-  API Server (Render — Fastify 5)
+  API Server 
   Serves jobs, runs resume matching, enforces security & rate limits
          │
-         ├──► Database (PostgreSQL 17)
+         ├──► Database 
          │    Stores verified jobs, companies, skills & user alerts
          │
          └──► Background Workers (GitHub Actions — every 30 mins)
